@@ -1,0 +1,7 @@
+{
+  "name": "Parola AI",
+  "short_name": "ParolaAI",
+  "display": "standalone",
+  "start_url": "index.html",
+  "lang": "zh-CN"
+}
